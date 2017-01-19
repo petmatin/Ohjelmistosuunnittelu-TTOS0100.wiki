@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](http://www.ullanunelma.fi/images/products/kissa-suorakaide2-c94f7ee7_orig.png)
+![](http://www.ullanunelma.fi/images/products/kissa-suorakaide2-c94f7ee7_orig.png | width=250)
 
 
 ### Tiedot
